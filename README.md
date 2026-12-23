@@ -1,2 +1,4 @@
-# kreator-indeksu-materialowego
-Kreator indeksu materiałowego 3.0 - MDM PoC
+# Kreator 3.0 — pakiet testowy PoC
+Publikacja: rozpakuj ZIP, utwórz publiczne repozytorium GitHub, wgraj zawartość do root (w tym .nojekyll), Settings > Pages > Deploy from a branch > main > root. Demo działa bez Supabase; dane w pamięci, role symulowane. Moduły 2.0 nadal na osobnym local.html.
+Supabase: użyj nowego projektu testowego. SQL Editor: schema.sql, następnie seed.sql. Utwórz konta w Auth, przypisz UUID przez INSERT INTO public.members(uid,role) VALUES ('UUID','operator'); analogicznie reviewer, approver, admin. W zakładce Połączenie wprowadź URL projektu, klucz publiczny i dane logowania. NIGDY service_role. Nie używaj danych służbowych. 120 syntetycznych materiałów (100 monitorów i 20 klawiatur).
+Testy: node --test advanced.test.mjs extended.test.mjs; python browser3.py (Playwright i Chromium, dostosuj ścieżkę). Raporty w paczce. SQL, RLS, równoległe transakcje oraz biblioteki PDF.js/Tesseract.js nie zostały uruchomione w tym środowisku; to pakiet do integracji, nie wydanie produkcyjne. Dashboard historyczny zapisuje liczebność i brak źródła, nie wszystkie metryki. OTD umożliwia dodawanie pojęć przez admina, bez pełnego workflow OTD. Import i eksport 2.0 pozostają lokalne. Nie ma deklaracji zgodności ISO.

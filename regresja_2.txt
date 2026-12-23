@@ -1,0 +1,21 @@
+✔ 100 syntetycznych rekordów i jakość (30.835164ms)
+✔ Synonimy i niejednoznaczność (5.094353ms)
+✔ GTIN kontrolny (0.291862ms)
+✔ Jednostki i zakresy (11.87197ms)
+✔ Warunki OLED i PD (48.957237ms)
+✔ Duplikat i konflikt MPN (4.731243ms)
+✔ Nowy indeks i unikalność MATNR (5.054494ms)
+✔ Migawki OTD i IG (16.06612ms)
+✔ CSV cudzysłowy i formuły (0.946444ms)
+✔ Import mapowany, walidacja i duplikat w paczce (7.974206ms)
+✔ Kopia uszkodzona i poprawna (59.082713ms)
+✔ Klawiatura i masa (4.073126ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 388.88382
+PASS E2E Chromium: start, 100 rekordow, 6 krokow, zapis 101, trwalosc IndexedDB, pozostale ekrany, brak pageerror
